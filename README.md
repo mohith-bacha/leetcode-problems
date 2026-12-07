@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohith-bacha/leetcode-problems/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/mohith-bacha/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [0054-spiral-matrix](https://github.com/mohith-bacha/leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/mohith-bacha/leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/mohith-bacha/leetcode-problems/tree/master/0074-search-a-2d-matrix) |
@@ -48,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/mohith-bacha/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/mohith-bacha/leetcode-problems/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [3243-count-the-number-of-powerful-integers](https://github.com/mohith-bacha/leetcode-problems/tree/master/3243-count-the-number-of-powerful-integers) |
 | [3396-valid-word](https://github.com/mohith-bacha/leetcode-problems/tree/master/3396-valid-word) |
@@ -148,4 +150,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/mohith-bacha/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/mohith-bacha/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
