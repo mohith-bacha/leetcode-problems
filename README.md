@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohith-bacha/leetcode-problems/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/mohith-bacha/leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/mohith-bacha/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/mohith-bacha/leetcode-problems/tree/master/0496-next-greater-element-i) |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/mohith-bacha/leetcode-problems/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/mohith-bacha/leetcode-problems/tree/master/0231-power-of-two) |
 | [0396-rotate-function](https://github.com/mohith-bacha/leetcode-problems/tree/master/0396-rotate-function) |
@@ -149,9 +151,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/mohith-bacha/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/mohith-bacha/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
