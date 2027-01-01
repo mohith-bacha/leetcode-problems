@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohith-bacha/leetcode-problems/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/mohith-bacha/leetcode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/mohith-bacha/leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/mohith-bacha/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/mohith-bacha/leetcode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0202-happy-number](https://github.com/mohith-bacha/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/mohith-bacha/leetcode-problems/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/mohith-bacha/leetcode-problems/tree/master/0231-power-of-two) |
@@ -51,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/mohith-bacha/leetcode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/mohith-bacha/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/mohith-bacha/leetcode-problems/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [3243-count-the-number-of-powerful-integers](https://github.com/mohith-bacha/leetcode-problems/tree/master/3243-count-the-number-of-powerful-integers) |
